@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.27](https://github.com/AlexsJones/llmfit/compare/v1.1.26...v1.1.27) (2026-12-14)
+
+
+### Bug Fixes
+
+* **scraper:** keep published checkpoints free of GGUF sources ([3144e86](https://github.com/AlexsJones/llmfit/commit/3144e86c36c59e24c4c74284c240490912baab09))
+
 ## [1.1.26](https://github.com/AlexsJones/llmfit/compare/v1.1.25...v1.1.26) (2026-12-14)
 
 
